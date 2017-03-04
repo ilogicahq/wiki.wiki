@@ -1,4 +1,4 @@
-# Branching Model: Incorporar Features o Hotfixes
+# Incorporar Features o Hotfixes
 
 Siempre que trabajamos en un proyecto, lo ideal es hacerlo lo más ordenado posible, para así agilizar la lectura del avance del desarrollo y evitar sobreescribir cambios.
 
